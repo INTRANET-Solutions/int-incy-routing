@@ -35,6 +35,7 @@
         "regexp:^([\\w\\-\\.]+\\.)ru$",
         "regexp:^([\\w\\-\\.]+\\.)su$",
         "regexp:^([\\w\\-\\.]+\\.)рф$",
+        "regexp:^([\\w\\-\\.]+\\.)онлайн$",
         "regexp:^([\\w\\-\\.]+\\.)xn--p1ai$",
         "geosite:torrent",
           "domain:gosuslugi.ru",
